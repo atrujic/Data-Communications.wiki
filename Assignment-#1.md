@@ -14,6 +14,8 @@ Primary function of a Local Area Network is to allow users to share resources wi
 
 One of the most common issues that LAN faces is Duplicate IP Addresses. This issue happens when two or more devices attempt to share a single IP address. When this happens, neither of the devices have access to the network. One of the reason why this issue can happen is that 2 computers were assigned the same static IP address. Another reason could be that the Internet Service Provider (ISP) accidentally assigned two people the same IP Address. There are several more reasons why this issue could happen, but in the next section we will see how to resolve those issue and make sure they don't occur anymore.
 
+![Duplicated IP Address](https://github.com/atrujic/Data-Communications/blob/master/Assignment%231/Documentation/duplicated-ip-address.png)
+
 ## Methodology
 Either two computers were assigned the same static IP address, ISP assigned two people the same IP address, or something else caused the duplicated addresses, there is a solution to this common problem. Depending on the operating system and current network configuration, there are several steps that we can follow to fix the issue. 
 
