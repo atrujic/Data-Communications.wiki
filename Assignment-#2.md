@@ -10,9 +10,6 @@ There are 2 main models that describe the process of how data travels from one p
 
 Now that we explain how data is transferred in Local Area Network, let's talk about Wide Area Network(WAN). WAN is a network that interconnects devices over the large geographical area such as cities, countries, continents and even the solar system. WAN relies on a MESH topology where each computer, often referred to as node, is interconnected with other nodes and the communication between the nodes is made possible by sub-network. Sub-network makes connection between nodes and the network. There are two types of mesh topology, full mesh and partially-connected mesh. In a full mesh topology, all nodes in the network are connected to each other, while in partially-connected mesh at least 2 nodes are connected to multiple other nodes in the network. Some advantages of a mesh technology is that it can handle a lot of traffic as more than one device can send data at the same time. Because nodes in the network are interconnected, a failure of one device doesn't cause the network to break. On top of that, this type of network is easily scalable as adding new devices will not cause any harm in the network.
 
-One main disadvantage of WAN that we will focus on in this paper is that WAN is slower than LAN in most of the cases, due to it's size.
-
-
 
 ## Methodology
 
