@@ -26,14 +26,15 @@ All of the mentioned networks can fail and data transfer between users in the ne
 One of the best ways to keep WAN secured is to require network users to connect to the network via Virtual Private Network(VPN). VPN acts as a middle man in the communication process and protects the data that is transferred via WAN. It enables WAN users to send and receive data through the encrypted channel, so that malicious users and hackers cannot see what the data is and make sense of it.
 
 ## Results
-
+In the previous section we discussed some of the issues that all of networks face. More specifically, we discussed security risks within Wide Area Networks. We proposed a solution, which would require all users to connect to WAN through the VPN, which will secure the data and make sure that communication between users in the network is encrypted, thus lowering security risks.
 
 ## Conclusion
 In this paper we discussed the technical aspects of how data travel within various networks such as LAN, WAN, MAN, HAN and PAN. We learnt about each of the above mentioned networks, and took a closer look on how data is transferred from one computer to another within the network. We mentioned some issues and security risks that these network face and we provided possible solutions for those issues.
 
 ## Future Work
- 
+Future work can include going into more details about each of the networks, outlining their advantages and disadvantages, etc. We could also focus more on HAN and Home Automation as it is the trend with increased popularity nowadays.
 
 ## References 
 https://en.wikipedia.org/wiki/Internet_protocol_suite
 http://smarterware.org/2017/12/4-biggest-wan-problems-companies-face/
+White, Curt. Data Communications and Computer Networks. Course Technology Inc, 2012.
