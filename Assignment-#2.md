@@ -14,6 +14,13 @@ Now that we explain how data is transferred in Local Area Network, let's talk ab
 
 <br>![Full-Mesh Topology](https://github.com/atrujic/Data-Communications/blob/master/Assignment%232/Documentation/full-mesh-topology.jpg)<br>
 
+Metropolitan Area Network(MAN) is a network that connects multiple LANs and is usually the size of a city. We can say that MAN is a mix of LAN and MAN as it can connect multiple LANs into WAN. Metropolitan Area Network heavily relies on on fiber optic systems which assures high data transfer rates. Other than fiber optics, MAN can also be set up using leased lines, and high performance routers. Both of those alternatives are good, but fiber optics is still the fastest and that's why it's used the most. MANs are connected with a ring topology. More specifically, majority of MANs are SONET network that consists of multiple rings which makes sure that network can recover as quickly as possible in case of a failure.
+
+Personal are network has the range of only few meters and is used for connecting modern devices such as smartphones, PSs, laptops, TVs in order to enable data transmission between them. Data is transferred via USB or FireWire. Wireless PAN is also very popular since, the users don’t want unnecessary cables in small spaces and this is possible with the use of Bluetooth, Wireless USB, ZigBee…
+PANs are most often used to connect devices used for entertainment such as headphones, gaming consoles etc, but they can be connected to other, larger networks as well. That process is called uplink.
+
+Personal Area Network(PAN) is the network that connects wireless devices such as smartphones, laptops, smart TVs, etc. and it covers the area of few meters.
+
 
 ## Methodology
 
