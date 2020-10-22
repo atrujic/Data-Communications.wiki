@@ -16,23 +16,24 @@ Now that we explain how data is transferred in Local Area Network, let's talk ab
 
 Metropolitan Area Network(MAN) is a network that connects multiple LANs and is usually the size of a city. We can say that MAN is a mix of LAN and MAN as it can connect multiple LANs into WAN. Metropolitan Area Network heavily relies on on fiber optic systems which assures high data transfer rates. Other than fiber optics, MAN can also be set up using leased lines, and high performance routers. Both of those alternatives are good, but fiber optics is still the fastest and that's why it's used the most. MANs are connected with a ring topology. More specifically, majority of MANs are SONET network that consists of multiple rings which makes sure that network can recover as quickly as possible in case of a failure.
 
-Personal are network has the range of only few meters and is used for connecting modern devices such as smartphones, PSs, laptops, TVs in order to enable data transmission between them. Data is transferred via USB or FireWire. Wireless PAN is also very popular since, the users don’t want unnecessary cables in small spaces and this is possible with the use of Bluetooth, Wireless USB, ZigBee…
-PANs are most often used to connect devices used for entertainment such as headphones, gaming consoles etc, but they can be connected to other, larger networks as well. That process is called uplink.
+Personal Area Network(PAN) is the network that connects wireless devices such as smartphones, laptops, smart TVs, etc. and it covers the area of few meters. There are two ways that PAN can be established, wired or wireless. If PAN is established using wires, data between the users in the network is transferred via USB or FireWire. On the other hand, infrared, Bluetooth, ZigBee etc. are used to transfer data if the network is wireless. 
 
-Personal Area Network(PAN) is the network that connects wireless devices such as smartphones, laptops, smart TVs, etc. and it covers the area of few meters.
-
+Home Area Network(HAN), as the name suggests, is the network that interconnects devices such as smart phones, laptops, smart TVs, home security systems etc. inside of the house. Similar to LAN and PAN, it can be connected using wires and wirelessly, where wireless setups are usually preferred. We are seeing increased trend in HAN, especially with IoT devices that enables home owner to control lights, temperature, appliances such as fridge etc. using this network. This process is called Home Automation or Smart Homes.
 
 ## Methodology
+All of the mentioned networks can fail and data transfer between users in the network can be interrupted/stopped. A common problem between all of the networks is security, especially with networks that are connected wirelessly, such as WAN. Some of the risks that WAN face are viruses, malware, e-mail phishing scams, etc. All of these attacks have a goal to gain unauthorized access to the network and compromise it. Users who get unauthorized access to the network can steal data and harm the network in many other ways.
 
+One of the best ways to keep WAN secured is to require network users to connect to the network via Virtual Private Network(VPN). VPN acts as a middle man in the communication process and protects the data that is transferred via WAN. It enables WAN users to send and receive data through the encrypted channel, so that malicious users and hackers cannot see what the data is and make sense of it.
 
 ## Results
 
 
 ## Conclusion
-
+In this paper we discussed the technical aspects of how data travel within various networks such as LAN, WAN, MAN, HAN and PAN. We learnt about each of the above mentioned networks, and took a closer look on how data is transferred from one computer to another within the network. We mentioned some issues and security risks that these network face and we provided possible solutions for those issues.
 
 ## Future Work
  
 
 ## References 
- 
+https://en.wikipedia.org/wiki/Internet_protocol_suite
+http://smarterware.org/2017/12/4-biggest-wan-problems-companies-face/
