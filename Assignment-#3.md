@@ -1,4 +1,4 @@
-# What is network congestion, what are the possible examples and how to protect our network from future network congestion problems.
+# What is network congestion? What are the possible examples and how to protect our network from future network congestion problems?
 
 ## Abstract
 
