@@ -25,5 +25,5 @@ Repeat everything again.
 
 ## References 
 https://vpnoverview.com/vpn-information/what-is-a-vpn/ <br>
-https://whatismyipaddress.com/nat
+https://whatismyipaddress.com/nat <br>
 https://searchnetworking.techtarget.com/definition/DHCP
