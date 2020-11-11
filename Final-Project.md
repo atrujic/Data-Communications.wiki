@@ -8,6 +8,7 @@ An edge device is any device that interconnects Local Area Network and Wide Area
 
 As we mentioned above, there are various types of edge devices that serve different purpose on the network. The most common edge device is an edge router. The purpose of an edge router is to connect a local area network such as a campus network to a wide are network or the Internet. From this example we can see that edge router acts like a bridge between two or more networks. As we discussed, IoT have brought the usage of edge devices to a new level. From the basic consumer's point of view, the most popular term that is a part of IoT, is a "smart home". Smart home is a network of devices and appliances which are controlled via a single device such as a smartphone or smart speaker. An example of a Smart Home is having a Smart TV that has Amazon's Alexa integrated with it, and an echo dot. Having an echo dot, you can command Alexa to turn the TV on or off, change the volume, switch channels, etc. More and more smart devices are now Alexa compatible and can be controlled with the voice. 
 ## Methodology
+In the previous sections we defined what an edge device is, and what is its primary purpose. In this section we will see how edge devices are used in the real world, and what are some of their advantages and disadvantages. 
 
 
 ## Results
