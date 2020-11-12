@@ -41,3 +41,4 @@ This project covered the topic of edge devices. In the introduction part, inform
 Technology is ever evolving field and as mentioned in methodology, better solutions for security problems and data management are needed in order to maximize the potential of edge devices, and that is what the future work should be focused on.
 
 ## References 
+https://searchnetworking.techtarget.com/definition/edge-device
